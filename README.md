@@ -1,2 +1,2 @@
 # Hey, I'm Tonmoy Biswas 👋
-#Hi
+I am a Computer Science student at California State University, Sacramento, with a passion for technology, problem-solving, and building solutions that create meaningful impact. Through my academic coursework and personal projects, I have developed a foundation in software development, programming, and analytical thinking while continuously expanding my technical skill set.
